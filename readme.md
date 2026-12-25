@@ -28,7 +28,6 @@ PAM is being developed in stages. **This release focuses on search, safe indexin
 Indexing time depends on several factors, including the number and types of files, document complexity, and storage performance. Archives stored on external USB drives may take longer to index than those on internal drives, depending on the connection and hardware. The estimated time remaining (ETA) may fluctuate during indexing, particularly while PAM is processing files of varying complexity. This is normal and does not necessarily indicate a problem.
 
 ### Saved index archives
-
 * Save the current index as a named archive.
 * Load a saved archive, restoring its database, settings and associated reports.
 * Reset the active index without deleting saved archives.
