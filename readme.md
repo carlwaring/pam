@@ -24,6 +24,9 @@ PAM is being developed in stages. **This release focuses on search, safe indexin
 * Stop an indexing operation safely. Interrupted indexing never activates a partially built database. The previous valid index is preserved, if one exists. Build a replacement database separately and validate it before activation, retaining a previous-index backup for recovery.
 **Note on Scope:** PAM indexes one selected root per active index. Saved index archives allow users to retain and switch between indexed roots; this is not simultaneous multi-root searching.
 
+### Indexing Performance Note
+Indexing time depends on several factors, including the number and types of files, document complexity, and storage performance. Archives stored on external USB drives may take longer to index than those on internal drives, depending on the connection and hardware. The estimated time remaining (ETA) may fluctuate during indexing, particularly while PAM is processing files of varying complexity. This is normal and does not necessarily indicate a problem.
+
 ### Saved index archives
 
 * Save the current index as a named archive.
