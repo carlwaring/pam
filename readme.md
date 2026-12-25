@@ -42,7 +42,7 @@ PAM generates a self-contained HTML statistics report with:
   
 * **Direct and recursive** file counts and sizes for indexed folders.
 * Similar-folder *candidates* based on matching folder names.
-* Indexing duration when generated after an indexing operation. The initial report is saved as `archive\_statistics.html`. Subsequent re-indexing writes `archive\_statistics\_reindex.html`, preserving the initial report. Both identify their indexing type.
+* Indexing duration when generated after an indexing operation. The initial report is saved as `statistics.html`. Subsequent re-indexing writes `statistics_reindex.html`, preserving the initial report. Both identify their indexing type.
 **Note:** Recursive sizes describe indexed files within each folder and its descendants. A single overall archive-size figure is not yet displayed as a separate headline statistic.
 
 ### Interface
